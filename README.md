@@ -1,27 +1,56 @@
 <div align="center">
 
-<!-- Animated Satellite/Globe Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:50C878,100:4169E1&height=200&section=header&text=Geospatial%20AI%20%7C%20Cloud%20Analytics&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Mapping%20Intelligence%20from%20Space%20to%20Policy&descAlignY=55&descAlign=50" width="100%"/>
+<!-- Animated Header with Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:50C878,100:4169E1&height=200&section=header&text=Ujjwal%20Kumar%20Swain&fontSize=50&fontColor=fff&fontAlignY=35&desc=Geospatial%20AI%20and%20Data%20Policy%20Analyst&descAlignY=55&descAlign=50" width="100%"/>
+
+### Geospatial AI & Data Policy Analyst | Cloud & Machine Learning Enthusiast
+
+<!-- Animated Typing Effect -->
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=4A90E2&center=true&vCenter=true&width=700&lines=Processing+Satellite+Imagery+at+Scale;Building+Geospatial+Deep+Learning+Models;Deploying+ML+Pipelines+on+Cloud;Analyzing+Spatial+Patterns+for+Policy;Contributing+to+Sustainable+Development" alt="Typing SVG" /></a>
+</p>
+
+<br/>
+
+*I transform satellite data into actionable intelligence, building scalable geospatial ML pipelines on cloud infrastructure to drive evidence-based policy decisions for sustainable development.*
 
 </div>
+
+<br/>
+
+<div align="center">
+
+**🛰️ Satellite Imagery Processing** • **🤖 Geospatial Deep Learning** • **☁️ Cloud ML Pipelines** • **📊 Policy Analytics** • **🌍 Sustainable Development**
+
+</div>
+
+<br/>
 
 <div align="center">
   
-### 🛰️ Geospatial AI Data & Policy Analyst
-### ☁️ Cloud Infrastructure | 🤖 ML/DL Enthusiast | 🌍 Earth Intelligence
+### 🛰️ Mapping Intelligence from Space to Policy
+### ☁️ Cloud Infrastructure | 🤖 ML/DL | 🌍 Earth Intelligence
 
 </div>
-
-<!-- Animated Typing SVG -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4A90E2&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Transforming+Satellite+Data+into+Actionable+Insights+%F0%9F%9B%B0%EF%B8%8F;Building+Scalable+Geospatial+ML+Pipelines+%E2%98%81%EF%B8%8F;Bridging+Technology+%26+Policy+for+Earth+Solutions+%F0%9F%8C%8D" alt="Typing Animation" />
-</p>
 
 ---
 
 <div align="center">
 
 ## 🌐 **Geospatial Technology Stack**
+
+### 💻 Languages & Core Technologies
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+</p>
+
+### 🛠️ Frameworks & Tools
 
 <!-- Animated Map Layers Concept -->
 <table>
@@ -51,41 +80,40 @@
 
 ### 🗺️ **Geospatial Specializations**
 
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "domain": "Remote Sensing & Earth Observation",
-        "skills": ["Sentinel-2", "Landsat", "SAR Analysis", "Multispectral Imaging"]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "domain": "Geospatial ML/AI",
-        "skills": ["Semantic Segmentation", "Object Detection", "Change Detection", "Time Series Analysis"]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "domain": "Cloud Geospatial Architecture",
-        "skills": ["Google Earth Engine", "Planetary Computer", "Cloud-Optimized GeoTIFFs", "Serverless GIS"]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "domain": "Policy & Analytics",
-        "skills": ["Environmental Policy", "Urban Planning", "Climate Data Analysis", "SDG Monitoring"]
-      }
-    }
-  ]
-}
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🛰️ Remote Sensing & Earth Observation**
+- Sentinel-2 & Landsat Analysis
+- SAR (Synthetic Aperture Radar)
+- Multispectral Imaging
+- Time Series Analysis
+
+**🤖 Geospatial ML/AI**
+- Semantic Segmentation
+- Object Detection in Satellite Imagery
+- Change Detection Algorithms
+- Spatial-Temporal Modeling
+
+</td>
+<td width="50%" valign="top">
+
+**☁️ Cloud Geospatial Architecture**
+- Google Earth Engine
+- Planetary Computer
+- Cloud-Optimized GeoTIFFs (COGs)
+- Serverless GIS Solutions
+
+**📊 Policy & Analytics**
+- Environmental Policy Analysis
+- Urban Planning & Growth Modeling
+- Climate Data Analysis
+- SDG Monitoring & Reporting
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -95,11 +123,15 @@
 
 ## ☁️ **Cloud & Infrastructure**
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=gcp,aws,azure,docker,kubernetes,terraform,github,githubactions" />
+</p>
 
-### 🏗️ Building Scalable Earth Intelligence Platforms
+<p align="center"><b>🏗️ Building Scalable Earth Intelligence Platforms</b></p>
 
 </div>
+
+<div align="left">
 
 ```python
 class GeospatialDataEngineer:
@@ -122,6 +154,8 @@ class GeospatialDataEngineer:
             "🌍 Contribute to sustainable development goals"
         ]
 ```
+
+</div>
 
 ---
 
@@ -265,4 +299,4 @@ Building scalable systems with:<br>
 <!-- Animated Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:50C878,100:4169E1&height=120&section=footer" width="100%"/>
 
-</div>
+</div
