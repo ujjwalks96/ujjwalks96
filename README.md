@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- Animated Header with Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:50C878,100:4169E1&height=200&section=header&text=Ujjwal%20Kumar%20Swain&fontSize=50&fontColor=fff&fontAlignY=35&desc=Geospatial%20AI%20and%20Data%20Policy%20Analyst&descAlignY=55&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:50C878,100:4169E1&height=200&section=header&text=Ujjwal%20Kumar%20Swain&fontSize=50&fontColor=fff&fontAlignY=35" width="100%"/>
 
-### Geospatial AI & Data Policy Analyst | Cloud & Machine Learning Enthusiast
+### Geospatial AI & Data Policy Analyst | Data Analytics
 
 <!-- Animated Typing Effect -->
 <p align="center">
@@ -299,4 +299,4 @@ Building scalable systems with:<br>
 <!-- Animated Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:50C878,100:4169E1&height=120&section=footer" width="100%"/>
 
-</div
+</div>
