@@ -3,7 +3,7 @@
 <!-- Animated Header with Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:50C878,100:4169E1&height=200&section=header&text=Ujjwal%20Kumar%20Swain&fontSize=50&fontColor=fff&fontAlignY=35" width="100%"/>
 
-### Geospatial AI & Data Policy Analyst | Data Analytics
+### Geospatial AI Data & Policy Analyst | Data Analytics
 
 <!-- Animated Typing Effect -->
 <p align="center">
