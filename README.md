@@ -190,18 +190,6 @@ Building scalable systems with:<br>
 
 </div>
 
----
-
-<div align="center">
-
-## 📊 **GitHub Analytics**
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=ujjwalks96&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=4A90E2&icon_color=50C878"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalks96&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4A90E2"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwalks96&theme=tokyonight&hide_border=true&background=0D1117&ring=4A90E2&fire=50C878&currStreakLabel=4A90E2" />
-
-</div>
 
 ---
 
